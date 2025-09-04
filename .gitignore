@@ -1,0 +1,27 @@
+# ==== Archivos de datos grandes ====
+*.csv
+*.xlsx
+*.xls
+*.geojson
+*.pkl
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ==== Archivos temporales de LaTeX ====
+*.aux
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# ==== Archivos temporales de Python ====
+__pycache__/
+*.pyc
+*.pyo
