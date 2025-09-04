@@ -29,6 +29,8 @@ Hay otras carpetas que no contienen los datos base, estas son:
 
 	- Modelos: Contiene los modelos finales
 
+Nótese que en este reporsitorio se han obviado los archivos grandes por límitación de GitHub. Para descargar el proyecto completo, incluyendo los archivos grandes, usa el siguiente link de Google Drive:
 
+https://drive.google.com/drive/folders/1TtTp6NWjPlYxG23LoujFXR8ncoEt7-aX?usp=sharing
 
 	
